@@ -88,6 +88,18 @@ python pk_tax.py calc --year 2025 --income 6000000 --withholding 50000
 
 ---
 
+## How a salaried refund actually works <a name="refund"></a>
+
+When step 6 above comes out **negative** (a refundable / credit balance — common for a fully-withheld salaried person), that balance is **NOT paid out automatically**. To actually receive it:
+
+1. **Set a Primary bank account + matching IBAN in your OWN name** in the IRIS profile so FBR has somewhere to credit the money.
+2. **File a separate refund application:** Refund menu → **'170 (Application for refund of tax paid in excess)'** → select the **Tax Year** → submit. Filing the return alone does not trigger payment.
+3. **Apply within 2 years** of the later of filing the return or paying the tax.
+4. The balance may instead be **carried forward / adjusted against a future year** (§170(3)) rather than refunded in cash.
+5. A **late filer is not entitled to the refund until on the ATL** — get current on the Active Taxpayer List first.
+
+---
+
 ## Why a foreign-salary worker usually owes the full slab tax at filing <a name="foreign-owes"></a>
 
 A domestically employed person has tax **withheld monthly by the employer's payroll**, so at filing the balance is often near zero. A **foreign employer does not operate Pakistani payroll withholding** — they pay the salary **gross** into the PKR account. Therefore:

@@ -41,7 +41,7 @@ iris.fbr.gov.pk (login: CNIC + password, verify actions with PIN)
 | **Personal** | CNIC, name (as per CNIC), DOB, cell, email, residential address |
 | **Property** | Residential address (from utility bill) to confirm residence |
 | **Link / Source of income** | Add source → select **"Salary"** |
-| **Bank account** | IBAN (optional at registration, useful later) |
+| **Bank account** | Set a **Primary** bank account + matching **IBAN in your own name** — **REQUIRED to receive a refund** (FBR credits the refund to this IBAN; see the §170 refund step). |
 | **Attachments** | CNIC copy, utility bill (address proof) |
 
 Outcome to look for: **Completed Tasks → "181 (Order to grant registration)."**
@@ -54,7 +54,7 @@ Outcome to look for: **Completed Tasks → "181 (Order to grant registration)."*
 |---------|---------------|---------------------|
 | **Income from Salary** | Gross annual salary (PKR). Foreign-salary worker: total PKR salary credits for the year (from bank statements). | `03`, `05` |
 | **Tax Chargeable / Computations** | Click **Calculate**; IRIS applies the year's slab + surcharge (if income > 10M). | `06` |
-| **Adjustable Tax / Tax Already Paid** | All WHT already deducted: bank profit, mobile/internet, vehicle, electricity (if any). Each is a credit. | `03`, `06` |
+| **Adjustable Tax / Tax Already Paid** | WHT already deducted — claim ONLY what you were actually charged, cross-checked to Maloomat: **§149** (salary), **§151** (profit on debt / bank deposits), **§236** (telephone / mobile / internet — adjustable), **§234** (annual vehicle TOKEN tax) listed SEPARATELY from **§231B** (vehicle purchase / registration / transfer), and **§236C / §236K** (property sale / purchase — only if transacted). Note **§231AB** (cash withdrawal) exists but ATL filers are exempt, so for a filer it should be ~zero. For a typical salaried/remote worker the usual credits are **§236 telecom + §151**. | `03`, `06` |
 | **Tax Reductions / Credits / Exempt income** | Genuine credits/reductions/exempt income only — don't invent. Pakistan-source salary is **not** exempt. | `05` |
 | **Computation / Tax Payable** | Review tax payable/refundable. If payable, pay via PSID before submit. | `06`, `08` |
 | **Wealth Statement (116)** | Complete and **balance the reconciliation** (see below). | `04` |
@@ -83,7 +83,7 @@ Inflows to capture in reconciliation: gifts/loans received, inheritance, **forei
 |-------|------------------------|------------------------------|
 | **Payment type / tax head** | Income Tax (annual return) | Income Tax → payment nature **"Misc"**, **Surcharge for ATL (182A)** *(verify label on screen)* |
 | **Tax year** | The year being filed | The year being filed |
-| **Amount** | The computed tax payable | **Rs. 1,000** (individual) |
+| **Amount** | The computed tax payable | **§182A flat surcharge, by category & DATE:** Individual **Rs 1,000** / AOP Rs 10,000 / Company Rs 20,000 **through 30 Jun 2026**; **Individual Rs 25,000** / AOP Rs 50,000 / Company Rs 100,000 **from 1 Jul 2026** (Finance Act 2026). Depends on WHEN you pay — *verify the figure on the live e-Payment screen / current FBR notification* (see `07`). |
 | **Output** | **PSID** → pay → **CPR** | **PSID** → pay → **CPR** |
 
 Payment channels: internet/mobile banking (**Bill Payments → FBR/Government**, enter PSID; some apps need a `999999`/1Bill prefix), ATM, Easypaisa/JazzCash, or over the counter. CPR reflects in IRIS, usually within 24 hours. See `08`.

@@ -13,7 +13,7 @@ Fill this in as you collect each item. `[ ]` = to do, `[x]` = done.
 ## B. Which year am I filing?
 - [ ] Tax year: ____________  (named for the 30 June it ends on; TY2025 = Jul 2024–Jun 2025)
 - [ ] Checked FBR for the current/extended **deadline** for this year
-- [ ] Status I expect: ☐ active filer (on time)  ☐ late filer (pay Rs. 1,000 surcharge)
+- [ ] Status I expect: ☐ active filer (on time)  ☐ late filer (pay current §182A surcharge: Rs 1,000 through 30 Jun 2026; Rs 25,000 from 1 Jul 2026 — verify; see references/07)
 
 ## C. Income evidence
 - [ ] Bank statements for **every** account, full year (1 Jul – 30 Jun)
@@ -74,7 +74,9 @@ Fill this in as you collect each item. `[ ]` = to do, `[x]` = done.
 - [ ] Salary, WHT credits, wealth statement entered in IRIS; reconciliation balances
 - [ ] PSID generated and tax **paid**; CPR reflected
 - [ ] Return **submitted** (PIN); both 114(1) + 116 in **Completed Tasks**
-- [ ] If late: Section 182A surcharge (Rs. 1,000) PSID **paid**
+- [ ] If late: current §182A surcharge (Rs 1,000 through 30 Jun 2026; Rs 25,000 from 1 Jul 2026 — verify; see references/07) PSID **paid**
 - [ ] **ATL verified** — SMS `ATL <CNIC>` to **9966** → active
+- [ ] If a refund/credit balance is due: **Primary bank account + matching IBAN in my own name** set in IRIS profile, then **§170 refund application filed** (Refund → "170 (Application for refund of tax paid in excess)" → select Tax Year → submit) — within 2 years; a late filer is not entitled until on the ATL
+- [ ] If my income is genuinely **independent IT / software / IT-enabled service EXPORT** (not employment) → use the dedicated **`pk-it-export-filer`** skill (built for §154A final-tax filing); this checklist stays the default for genuine salaried employment
 
 Once K is all `[x]`, you are a **filer**.

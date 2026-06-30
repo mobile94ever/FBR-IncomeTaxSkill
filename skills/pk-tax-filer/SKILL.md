@@ -53,7 +53,7 @@ Walk the user through these stages in order. At each, load the reference file ab
 8. **Enter everything in IRIS.** Salary, adjustable withholding, wealth statement (`03`, `10`).
 9. **Pay any tax due.** Generate a **PSID**, pay it, let the **CPR** attach (`08`).
 10. **Submit** (PIN). Confirm both 114(1) + 116 are in **Completed Tasks** (`03`).
-11. **Get on the ATL.** If filing late, pay the **Rs. 1,000** Section 182A surcharge via PSID (`07`, `08`).
+11. **Get on the ATL.** Filing late triggers **both** the **§182(1) late-filing penalty** *and* the **§182A ATL-restoration surcharge** — a late filer typically owes both (these are separate; see `07`). Pay the §182A surcharge via PSID. It is a flat fee by taxpayer category and is **date-keyed** — Individual Rs. 1,000 through 30 June 2026, raised by the Finance Act 2026 to Individual Rs. 25,000 from 1 July 2026 (AOP/Company differ) — so don't treat any single number as permanent; verify the figure that applies on the date you pay (`07`, `08`).
 12. **Verify.** SMS `ATL <CNIC>` to **9966** (`07`). They're now a filer.
 
 ## The critical decision: how is foreign-employer / remote salary taxed?
@@ -62,7 +62,7 @@ This is the highest-stakes question in the whole filing and the most common plac
 
 > **Default (well-supported):** A resident individual who is a genuine **employee** of a foreign (e.g., German) company, **doing the work from Pakistan** and **paid in PKR**, earns **Pakistan-source salary** under Section 101 — taxed at **normal salaried slab rates**, declared under **"Income from Salary."** Section 102's foreign-salary exemption does **not** apply (the work is exercised in Pakistan and no foreign tax was withheld). The 0.25%/1% **IT-export final-tax regime (Section 154A) is for independent service-exporters/freelancers, not employees**, so it does **not** legally apply to a genuine employee.
 >
-> **Where it could differ:** If the relationship is genuinely **independent service provision** (invoices under a services/consultancy contract, own costs, no employee benefits), the IT-export regime *might* apply — far cheaper — but it needs **PSEB registration** (for 0.25%), correct **bank purpose coding**, and proper **repatriation**, and using it while really an employee is a **reclassification risk** with penalties.
+> **Where it could differ:** If the relationship is genuinely **independent service provision** (invoices under a services/consultancy contract, own costs, no employee benefits), the IT-export regime *might* apply — far cheaper — but it needs **PSEB registration** (for 0.25%), correct **bank purpose coding**, and proper **repatriation**, and using it while really an employee is a **reclassification risk** with penalties. If the person is genuinely an **independent IT / software / IT-enabled service-EXPORTER (not an employee)**, use the dedicated **`pk-it-export-filer`** skill — it is built for the §154A final-tax filing (1% non-PSEB / 0.25% PSEB) and routinely handles salary + export on one return (Business → Other Revenues + the Fixed/Final Tax schedule, combined return incl. 114(4) on-notice, refund, PSEB). This skill remains the default for genuine salaried employment — only hand off once the independent service-export branch is genuinely established.
 >
 > **Because this one decision can change the tax by an order of magnitude and the audit exposure, tell the user to confirm classification with a qualified tax advisor if there's any doubt.** Default them to the safe salaried treatment.
 
@@ -98,5 +98,6 @@ python pk_tax.py years
 - **The wealth reconciliation must net to zero** or IRIS blocks submission — validate with the script before the user touches the form, and never plug a gap with fake cash.
 - **Don't assert IRIS numeric field codes or bank purpose codes as settled fact** — navigate by stable field labels and tell the user to verify any specific code on the live form / with their bank (`10`).
 - **Don't hard-code the deadline** — FBR extends it most years; check the current notification for the tax year in question (`07`).
+- **Don't hard-code the §182A ATL-restoration surcharge** — it is a Finance-Act fee that changes (Individual Rs. 1,000 → Rs. 25,000 from 1 July 2026); verify the current amount for the date you actually pay (`07`).
 - **Location is irrelevant to the process** — IRIS is federal and identical nationwide; being in Islamabad, Karachi, or elsewhere changes only which RTO nominally holds the file, not the steps, forms, slabs, or deadlines.
 - **This skill is procedural guidance, not legal/tax advice.** For genuinely ambiguous or high-value situations (especially the employee-vs-service-exporter classification, foreign assets, or an FBR notice), recommend a qualified tax advisor.

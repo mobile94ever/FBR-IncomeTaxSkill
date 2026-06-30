@@ -79,6 +79,8 @@ This is the regime people *want* to use because it's dramatically cheaper. It's 
 
 Using the IT-export rate while actually being an employee is exactly the **misclassification** the authorities are watching for; it carries penalty and reassessment risk. The skill should present the cheaper route honestly as **conditional on the relationship genuinely being service-export**, never as a default trick for employees.
 
+> **Handoff (conditional):** If the person is genuinely an **INDEPENDENT IT / software / IT-enabled service-EXPORTER (not an employee)**, use the dedicated **`pk-it-export-filer`** skill — it is built for the §154A final-tax filing (1% non-PSEB / 0.25% PSEB) and routinely handles salary + export on one return (Business → Other Revenues + the Fixed/Final Tax schedule, combined return incl. 114(4) on-notice, refund, PSEB). This skill remains the **default for genuine salaried employment** — only hand off once the independent service-export branch is genuinely established.
+
 ---
 
 ## The decision tree <a name="decision-tree"></a>
@@ -104,6 +106,8 @@ Is the relationship genuinely EMPLOYMENT or genuinely SERVICE-EXPORT?
 ```
 
 For **this user** (3 years as a remote *employee* of a German company, "treated like a normal job," paid in PKR), the tree lands squarely on: **Pakistan-source salary, normal slabs, "Income from Salary."**
+
+> **If the relationship is genuinely INDEPENDENT service-export (not an employee):** use the dedicated **`pk-it-export-filer`** skill — it is built for the §154A final-tax filing (1% non-PSEB / 0.25% PSEB) and routinely handles salary + export on one return (Business → Other Revenues + the Fixed/Final Tax schedule, combined return incl. 114(4) on-notice, refund, PSEB). Keep the default here as salaried — only hand off once the independent service-export branch is genuinely established.
 
 ---
 

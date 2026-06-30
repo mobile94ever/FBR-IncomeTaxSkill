@@ -65,7 +65,16 @@ The exact tab labels vary slightly year to year, but the salaried return always 
 - This tab shows your **gross tax liability** before credits.
 
 ### Adjustable Tax / Tax Already Paid
-- Enter every amount of tax **already withheld** from you during the year (each becomes a credit). Typical lines: tax on **profit on debt** (bank savings), tax on **mobile/internet/PTCL** bills, tax on **vehicle** token/registration, tax on **electricity** (if applicable). See [withholding](#withholding) below.
+- Enter every amount of tax **already withheld** from you during the year (each becomes a credit). See [withholding](#withholding) below.
+- **Domestic employees — the Section 149 credit:** your employer deducts tax monthly under **§149** and reports it; claim it on the **"Salary of Employees u/s 149"** line, supported by your salary certificate — for a fully-withheld salaried person this usually nets the return to near-zero or a refund. **WATCH THE PRE-FILL TRAP:** IRIS may pre-populate **both** your salary **and** the §149 credit. Verify against the certificate and do **not** enter either a second time — a duplicated salary inflates income and breaks the wealth reconciliation, and a duplicated/doubled credit overstates tax paid and can be auto-flagged or blocked. If the pre-filled §149 amount looks doubled, claim the **true certificate/CPR figure**.
+- **Common adjustable withholding credits to look for** (claim ONLY what you were actually charged, cross-checked to Maloomat):
+  - **§149** — salary
+  - **§151** — profit on debt / bank deposits
+  - **§236** — telephone / mobile / internet bills (adjustable)
+  - **§234** — annual vehicle **TOKEN** tax, listed **separately** from **§231B** (vehicle purchase / registration / transfer)
+  - **§236C / §236K** — property sale / purchase (only if transacted)
+  - Note **§231AB** (cash withdrawal) exists but **ATL filers are exempt**, so for a filer it should be **~zero**.
+  - For a typical salaried/remote worker the usual credits are **§236 telecom + §151**.
 - For a foreign-salary worker, note there is usually **no salary withholding** (a foreign employer doesn't operate Pakistani payroll tax), so the **full slab tax typically falls due at filing** — budget for this.
 
 ### Tax Reductions / Credits / Exempt income (as applicable)
@@ -73,6 +82,8 @@ The exact tab labels vary slightly year to year, but the salaried return always 
 
 ### Computation / Tax Payable
 - IRIS nets gross tax minus credits/withholding to show **tax payable or refundable**. If payable, generate and pay a PSID before submission.
+- If the result is **refundable**, note it is **not** paid out automatically: you must set a **Primary bank account + matching IBAN in your own name** in the IRIS profile and file a **separate §170 refund application** (see `08-payments-psid-cpr.md` / the refund subsection in `06-tax-rates-slabs.md`). A late filer is not entitled to the refund until on the ATL.
+- A return already filed can be **revised under §114(6)** (conditions apply) — use a professional for anything that **reduces tax or increases the refund**, as those revisions carry extra scrutiny/approval requirements.
 
 ### Wealth Statement (116)
 - A linked mandatory form. Covered fully in `04-wealth-statement.md`.
